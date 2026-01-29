@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name = prompt("Nhap ten");
+        let role = prompt("Nhap vai tro");
+        let bank = +prompt("nhap so du the");
+        let status = prompt("nhap trang thai the: ");
+        let deadline = +prompt("Nhap so ngay qua han tra sach");
+
+        status = status === "true"
+        
+        switch(role){
+            case  "admin" :
+                console.log("Chào Admin, bạn có toàn quyền hệ thống");
+                break;
+            case "student" :
+                console.log("Chào sinh viên, bạn có thể mượn sách");
+                break;
+            case "guest" :
+                console.log("Chào khách, bạn chỉ có thể đọc tại chỗ");
+                break;
+            default: 
+                console.log("Vai tro khong hop le");   
+        }
+        
+        if(!name) {
+            console.log("Tên người dùng không được để trống");
+        } else if(role !== "student" || role !== "admin"){
+            console.log("Vai trò không có quyền mượn sách");
+        } else if(bank <= 0){
+            console.log("Số dư tài khoản không hợp lệ");
+        } else if(!status){
+            console.log("Thẻ thư viện không hoạt động");
+        } else {
+            console.log("ĐƯỢC PHÉP MƯỢN SÁCH");
+        }
+        
+        let tienphat = 0;
+        if(deadline <= 0){
+            console.log("Cảm ơn bạn đã trả đúng hạn");
+        } else if(deadline >= 1 && deadline <= 5){
+            tienphat = deadline * 5000;
+            console.log("Ban bi phat" + tienphat + "đ");
+        } else if(deadline >= 6 && deadline <= 10){
+            tienphat = deadline * 10000;
+            console.log("Ban bi phat" + tienphat + "đ");
+        } else {
+            tienphat = 200000;
+            console.log("Ban bi phat" + tienphat +"đ");
+            console.log("TAI KHOA BI KHOA");
+        }
+    </script>
+</body>
+</html>

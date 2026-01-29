@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let namebook = prompt("Nhap ten sach: ");
+        let borrower = prompt("Nhap ten nguoi muon: ");
+        let lover = parseInt(prompt("muc do yeu thich: "));
+
+        if (lover === 5 || lover === 4 ) {
+            console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay");
+        } else if (lover === 3) {
+            console.log("Sách này khá ổn, có thể mượn");
+        } else if (lover === 2 || lover === 1) {
+            console.log("Sách này bạn có thể cân nhắc mượn lại sau");
+        } else {
+            console.log("Khong hop le");
+        }
+    </script>
+</body>
+</html>

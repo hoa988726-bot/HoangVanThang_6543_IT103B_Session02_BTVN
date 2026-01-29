@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let namebook = prompt("Nhap ten sach: ");
+        let name = prompt("Nhap ten nguoi muon: ");
+        let condition = prompt("Tinh trang sach: ");
+        let day = +prompt("Nhap so ngay muon: ");
+        let thethuvien = prompt("Ban co the thu vien khong")
+
+        if (condition === "co san" && thethuvien === "co") {
+            console.log("Chúc mừng, bạn có thể mượn sách này");
+        } else if (condition === "da muon" && day < 30) {
+            if(thethuvien === "co") {
+                console.log("Sách đang được mượn, vui lòng đợi đến khi trả lại");
+            } else if (condition === "khong") {
+                console.log("Bạn không thể mượn sách nếu không có thẻ thư viện");
+            } else {
+                console.log("khong hop le");
+            }
+        } else if (condition === "khong co") {
+            console.log("Sách này hiện tại không có sẵn trong thư viện, bạn có thể đăng ký mượn sau");
+        } else {
+            console.log("Thong tin khong hop le vui long nhap lai");
+        }
+    </script>
+</body>
+</html>

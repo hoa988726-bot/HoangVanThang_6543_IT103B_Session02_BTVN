@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let namebook = prompt("Nhap ten sach:");
+        let bookgenre = prompt("The loai sach: ");
+        let bookcondition = prompt("Tinh trang sach: ");
+
+        bookgenre = bookgenre.toLowerCase;
+        bookcondition = bookcondition.toLowerCase;
+        
+
+        if (bookgenre === "Khoa hoc" || bookgenre === "lich su") {
+            if (bookcondition === "co san") {
+                console.log("sach nay cos san trong thu vien");                
+            } else {
+                console.log("sach da duoc muon: ");
+            } 
+        } else if(bookgenre === "van hoc" || bookgenre === "truyen") {
+            console.log("Sach nay co the doc giai tri: ");
+        } else {
+            console.log("Sach nay khong duoc ho tro: ");            
+        }
+    </script>
+</body>
+</html>

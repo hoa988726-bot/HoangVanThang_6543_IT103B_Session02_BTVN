@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let namebook = prompt("Nhap ten sach:");
+        let status = prompt("Nhap trang thai sach: ");
+        let year = +prompt("Nhap nam xuat ban: ");
+        let current = +prompt("Nhap nam hien tai: ");
+
+        let sonamxuatban = current - year;
+
+        if (status === "co san" && sonamxuatban <= 5) {
+            console.log("Sách này mới và có sẵn để mượn");
+        } else if (status === "da muon" && sonamxuatban <= 10) {
+            console.log("Sách này đã mượn nhưng khá mới, có thể mượn lại sau");  
+        } else if (status === "da muon" && sonamxuatban > 10) {
+            console.log("Sách này đã mượn và khá cũ");
+        } else if (status === "co san" && sonamxuatban > 5) {
+            console.log("Sách này có sẵn nhưng đã lâu năm");
+        } else {
+            console.log("Khong hop le: ")
+        }
+    </script>
+</body>
+</html>
